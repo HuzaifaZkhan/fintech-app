@@ -1,0 +1,201 @@
+.profile-page { padding-bottom: 60px; }
+
+.profile-header { margin-bottom: 32px; }
+.profile-header h1 { margin-bottom: 6px; }
+
+.save-banner {
+  background: rgba(46, 204, 113, 0.12);
+  border: 1px solid rgba(46, 204, 113, 0.3);
+  color: var(--risk-low);
+  padding: 12px 18px;
+  border-radius: var(--radius);
+  margin-bottom: 24px;
+  font-size: 0.9rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.profile-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 28px;
+  align-items: start;
+}
+
+.profile-form { display: flex; flex-direction: column; gap: 0; }
+
+.form-section {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  margin-bottom: 5px;
+}
+
+.form-hint {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* option cards (for risk, horizon, liquidity) */
+.option-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.horizon-cards { grid-template-columns: repeat(3, 1fr); }
+
+.option-card {
+  background: var(--navy-800);
+  border: 1.5px solid var(--navy-600);
+  border-radius: 10px;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  transition: var(--transition);
+  text-align: left;
+}
+
+.option-card:hover {
+  border-color: rgba(212, 160, 23, 0.4);
+  background: var(--navy-700);
+}
+
+.option-card.selected {
+  border-color: var(--gold-500);
+  background: rgba(212, 160, 23, 0.08);
+}
+
+.opt-icon { font-size: 1.4rem; margin-bottom: 4px; }
+.opt-label { font-weight: 600; font-size: 0.9rem; color: var(--text-primary); }
+.opt-desc { font-size: 0.76rem; color: var(--text-muted); line-height: 1.4; }
+
+/* text input */
+.input-wrap {
+  display: flex;
+  align-items: center;
+  background: var(--input-bg);
+  border: 1px solid var(--navy-600);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.input-wrap:focus-within { border-color: var(--gold-500); }
+
+.input-prefix {
+  padding: 10px 14px;
+  background: var(--navy-800);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  border-right: 1px solid var(--navy-600);
+}
+
+.text-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  padding: 10px 14px;
+  font-size: 0.9rem;
+}
+
+.text-input:focus { outline: none; }
+.text-input.input-error { color: var(--risk-high); }
+
+/* goal chips */
+.goal-options { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.goal-chip {
+  background: var(--navy-800);
+  border: 1.5px solid var(--navy-600);
+  color: var(--text-secondary);
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.goal-chip:hover {
+  border-color: rgba(212, 160, 23, 0.4);
+  color: var(--text-primary);
+}
+
+.goal-chip.selected {
+  border-color: var(--gold-500);
+  background: rgba(212, 160, 23, 0.1);
+  color: var(--gold-400);
+  font-weight: 600;
+}
+
+.field-error {
+  color: var(--risk-high);
+  font-size: 0.78rem;
+  margin-top: 8px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 13px;
+  font-size: 0.95rem;
+  margin-top: 8px;
+}
+
+/* profile summary sidebar */
+.profile-summary {
+  position: sticky;
+  top: 76px;
+}
+
+.profile-summary h3 {
+  font-size: 1rem;
+  font-family: 'DM Sans', sans-serif;
+  margin-bottom: 16px;
+  color: var(--gold-400);
+}
+
+.summary-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.summary-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--navy-800);
+  text-transform: capitalize;
+}
+
+.summary-list li span { color: var(--text-muted); }
+.summary-list li strong { color: var(--text-primary); }
+
+.summary-note {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .profile-layout { grid-template-columns: 1fr; }
+  .profile-summary { position: static; }
+  .option-cards { grid-template-columns: 1fr; }
+  .horizon-cards { grid-template-columns: 1fr; }
+}

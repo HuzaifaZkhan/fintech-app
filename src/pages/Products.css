@@ -1,0 +1,44 @@
+.products-page { padding-bottom: 60px; }
+
+.products-header {
+  background: var(--navy-900);
+  border-bottom: 1px solid var(--navy-700);
+  padding: 36px 0 28px;
+  margin-bottom: 32px;
+}
+
+.products-header h1 { font-size: 2rem; margin-bottom: 6px; }
+.page-sub { color: var(--text-muted); font-size: 0.9rem; }
+
+.products-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.products-main { min-height: 400px; }
+
+.results-count {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.error-msg {
+  color: var(--risk-high);
+  background: rgba(231,76,60,0.1);
+  border: 1px solid rgba(231,76,60,0.3);
+  padding: 14px 18px;
+  border-radius: var(--radius);
+}
+
+/* animate products when filter changes */
+.products-animate {
+  animation: fadeIn 0.3s ease;
+}
+
+@media (max-width: 900px) {
+  .products-layout { grid-template-columns: 1fr; }
+  .filter-panel { position: static; max-height: none; }
+}

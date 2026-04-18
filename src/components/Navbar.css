@@ -1,0 +1,102 @@
+.navbar {
+  background: rgba(5, 12, 26, 0.96);
+  border-bottom: 1px solid var(--navy-700);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.brand-icon {
+  color: var(--gold-400);
+  font-size: 1.4rem;
+}
+
+.brand-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.brand-gold {
+  color: var(--gold-400);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.nav-link:hover {
+  color: var(--text-primary);
+  background: var(--navy-800);
+}
+
+.nav-link.active {
+  color: var(--gold-400);
+  background: rgba(212, 160, 23, 0.1);
+}
+
+.portfolio-link {
+  position: relative;
+  margin-left: 6px;
+  color: var(--gold-400);
+  border: 1px solid rgba(212, 160, 23, 0.3);
+}
+
+.portfolio-link:hover {
+  background: rgba(212, 160, 23, 0.1);
+  color: var(--gold-400);
+}
+
+.portfolio-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: var(--gold-400);
+  color: var(--navy-950);
+  font-size: 0.7rem;
+  font-weight: 700;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .navbar-inner { padding: 0 12px; }
+  .nav-link { padding: 5px 8px; font-size: 0.8rem; }
+  .brand-text { font-size: 1.1rem; }
+}

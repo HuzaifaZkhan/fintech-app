@@ -1,0 +1,171 @@
+.home-page { overflow-x: hidden; }
+
+/* HERO */
+.hero {
+  position: relative;
+  padding: 80px 20px 70px;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.hero-inner { position: relative; z-index: 2; max-width: 580px; }
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(212, 160, 23, 0.12);
+  color: var(--gold-400);
+  border: 1px solid rgba(212, 160, 23, 0.3);
+  padding: 5px 16px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 22px;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-size: 3rem;
+  line-height: 1.15;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.hero-sub {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.hero-btn { padding: 13px 28px; font-size: 0.95rem; }
+
+/* decorative rings */
+.hero-decoration {
+  position: absolute;
+  right: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 500px;
+  height: 500px;
+  pointer-events: none;
+}
+
+.deco-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 160, 23, 0.15);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ring-1 { width: 200px; height: 200px; border-color: rgba(212, 160, 23, 0.25); }
+.ring-2 { width: 340px; height: 340px; }
+.ring-3 { width: 480px; height: 480px; border-color: rgba(212, 160, 23, 0.07); }
+
+/* STATS BAR */
+.stats-bar {
+  background: var(--navy-900);
+  border-top: 1px solid var(--navy-700);
+  border-bottom: 1px solid var(--navy-700);
+  padding: 20px 0;
+  margin-bottom: 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.stat-item { display: flex; flex-direction: column; gap: 4px; }
+
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--gold-400);
+}
+
+.stat-lbl {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+/* CATEGORIES */
+.categories-section { margin-bottom: 56px; padding-top: 48px; }
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.category-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: var(--transition);
+  text-align: center;
+}
+
+.category-card:hover {
+  border-color: rgba(212, 160, 23, 0.4);
+  background: var(--navy-800);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.cat-icon { font-size: 2rem; }
+.cat-label { font-weight: 600; font-size: 0.95rem; color: var(--text-primary); }
+.cat-desc { font-size: 0.78rem; color: var(--text-muted); }
+
+/* FEATURED */
+.featured-section { margin-bottom: 56px; }
+.section-sub { color: var(--text-muted); font-size: 0.875rem; margin-top: -16px; margin-bottom: 24px; }
+
+/* CTA */
+.cta-section { margin-bottom: 48px; }
+
+.cta-card {
+  background: linear-gradient(135deg, var(--navy-700), var(--navy-800));
+  border: 1px solid rgba(212, 160, 23, 0.25);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.cta-text h2 { font-size: 1.5rem; margin-bottom: 10px; }
+.cta-text p { color: var(--text-secondary); max-width: 460px; font-size: 0.9rem; line-height: 1.6; }
+.cta-btn { white-space: nowrap; padding: 13px 26px; font-size: 0.95rem; }
+
+@media (max-width: 900px) {
+  .hero-title { font-size: 2.2rem; }
+  .hero-decoration { display: none; }
+  .categories-grid { grid-template-columns: repeat(2, 1fr); }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .hero { padding: 50px 16px 40px; }
+  .hero-title { font-size: 1.8rem; }
+  .cta-card { flex-direction: column; padding: 28px 20px; }
+  .cta-btn { width: 100%; text-align: center; padding: 12px; }
+}
